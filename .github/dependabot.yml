@@ -13,8 +13,6 @@ updates:
       # Issues with Vite
       - dependency-name: "eslint"
         versions: ["9"]
-      - dependency-name: "@typescript-eslint/eslint-plugin"
-        versions: ["8"]
     groups:
       dev-dependencies:
         patterns:
